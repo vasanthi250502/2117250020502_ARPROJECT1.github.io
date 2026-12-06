@@ -1,4 +1,4 @@
-const API_URL = "https://two117250020502-arproject1-github-io.onrender.com";
+const API_URL = "https://two117250020502-arproject1-github-io.onrender.com/api/dinosaurs";
 
 let dinosaurs = [];
 
